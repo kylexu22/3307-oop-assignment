@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>CreateCourseDialog</class>
+ <widget class="QDialog" name="CreateCourseDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>500</width>
+    <height>450</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Create Course</string>
+  </property>
+  <property name="styleSheet">
+   <string>QDialog {
+    background-color: #f5f5f5;
+}
+QLabel {
+    color: #333;
+    font-size: 13px;
+}
+QLineEdit, QTextEdit {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 8px;
+    font-size: 13px;
+}
+QLineEdit:focus, QTextEdit:focus {
+    border: 2px solid #4CAF50;
+}
+QPushButton {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #45a049;
+}
+QPushButton:pressed {
+    background-color: #3d8b40;
+}
+QPushButton#cancelButton {
+    background-color: #f44336;
+}
+QPushButton#cancelButton:hover {
+    background-color: #da190b;
+}</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <property name="spacing">
+    <number>15</number>
+   </property>
+   <property name="leftMargin">
+    <number>20</number>
+   </property>
+   <property name="topMargin">
+    <number>20</number>
+   </property>
+   <property name="rightMargin">
+    <number>20</number>
+   </property>
+   <property name="bottomMargin">
+    <number>20</number>
+   </property>
+   <item>
+    <widget class="QLabel" name="titleLabel">
+     <property name="text">
+      <string>Create New Course</string>
+     </property>
+     <property name="styleSheet">
+      <string>font-size: 24px; font-weight: bold; color: #2c3e50; margin-bottom: 10px;</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="courseNameLabel">
+     <property name="text">
+      <string>Course Name:</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLineEdit" name="courseNameEdit">
+     <property name="placeholderText">
+      <string>e.g., Object-Oriented Programming</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="courseCodeLabel">
+     <property name="text">
+      <string>Course Code:</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLineEdit" name="courseCodeEdit">
+     <property name="placeholderText">
+      <string>e.g., CS3307</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="lectureTimeLabel">
+     <property name="text">
+      <string>Lecture Time:</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLineEdit" name="lectureTimeEdit">
+     <property name="placeholderText">
+      <string>e.g., Monday 10:00 AM - 11:30 AM</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="instructorLabel">
+     <property name="text">
+      <string>Instructor Name:</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLineEdit" name="instructorEdit">
+     <property name="placeholderText">
+      <string>e.g., Dr. John Smith</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="termLabel">
+     <property name="text">
+      <string>Term:</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLineEdit" name="termEdit">
+     <property name="placeholderText">
+      <string>e.g., Fall 2024</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <spacer name="verticalSpacer">
+     <property name="orientation">
+      <enum>Qt::Orientation::Vertical</enum>
+     </property>
+     <property name="sizeHint" stdset="0">
+      <size>
+       <width>20</width>
+       <height>40</height>
+      </size>
+     </property>
+    </spacer>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="buttonLayout">
+     <property name="spacing">
+      <number>10</number>
+     </property>
+     <item>
+      <spacer name="horizontalSpacer">
+       <property name="orientation">
+        <enum>Qt::Orientation::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QPushButton" name="cancelButton">
+       <property name="objectName">
+        <string>cancelButton</string>
+       </property>
+       <property name="text">
+        <string>Cancel</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="createButton">
+       <property name="text">
+        <string>Create Course</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections>
+  <connection>
+   <sender>cancelButton</sender>
+   <signal>clicked()</signal>
+   <receiver>CreateCourseDialog</receiver>
+   <slot>reject()</slot>
+  </connection>
+  <connection>
+   <sender>createButton</sender>
+   <signal>clicked()</signal>
+   <receiver>CreateCourseDialog</receiver>
+   <slot>accept()</slot>
+  </connection>
+ </connections>
+</ui>
+

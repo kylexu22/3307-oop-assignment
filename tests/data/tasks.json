@@ -1,0 +1,44 @@
+[
+    {
+        "category": 2,
+        "courseCode": null,
+        "dueDate": 1766196846,
+        "estimatedTime": 120,
+        "isDaily": false,
+        "name": "Write Deliverable 3",
+        "notes": "",
+        "priorityLevel": 7,
+        "status": false,
+        "subtasks": [
+        ],
+        "username": "gtest_user_taskmanager"
+    },
+    {
+        "category": 0,
+        "courseCode": null,
+        "dueDate": 1766193246,
+        "estimatedTime": 20,
+        "isDaily": false,
+        "name": "No notify after remove",
+        "notes": "",
+        "priorityLevel": 4,
+        "status": false,
+        "subtasks": [
+        ],
+        "username": "gtest_user_taskmanager"
+    },
+    {
+        "category": 2,
+        "courseCode": null,
+        "dueDate": 1766193246,
+        "estimatedTime": 45,
+        "isDaily": false,
+        "name": "Finish tests",
+        "notes": "",
+        "priorityLevel": 6,
+        "status": true,
+        "subtasks": [
+        ],
+        "username": "gtest_user_taskmanager"
+    }
+]

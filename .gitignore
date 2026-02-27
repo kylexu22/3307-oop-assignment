@@ -1,0 +1,47 @@
+# Ignore build folders
+build/
+build-*/
+bin/
+
+# Qt Creator generated files
+*.pro.user
+*.qbs.user
+*.pro.user.*
+*.qbs.user.*
+*.qmlc
+*.jsc
+*.autosave
+
+# Compiled binaries and object files
+*.o
+*.obj
+*.so
+*.dll
+*.dylib
+*.a
+*.lib
+*.exe
+
+# Generated moc/ui/qrc files (in build directory)
+build/moc_*.cpp
+build/ui_*.h
+build/qrc_*.cpp
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+
+# Qt build system files
+Makefile*
+*.qmake.stash
+object_script.*
+
+# Logs and caches
+*.log
+*.cache
+*.tmp
+
+# macOS specific
+.DS_Store
+
+# Data files in bin directory (runtime data, not source)
+bin/data/

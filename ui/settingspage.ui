@@ -1,0 +1,392 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>SettingsPage</class>
+ <widget class="QMainWindow" name="SettingsPage">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>900</width>
+    <height>700</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Settings</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <property name="spacing">
+     <number>0</number>
+    </property>
+    <property name="leftMargin">
+     <number>0</number>
+    </property>
+    <property name="topMargin">
+     <number>0</number>
+    </property>
+    <property name="rightMargin">
+     <number>0</number>
+    </property>
+    <property name="bottomMargin">
+     <number>0</number>
+    </property>
+    <item>
+     <widget class="QScrollArea" name="scrollArea">
+      <property name="widgetResizable">
+       <bool>true</bool>
+      </property>
+      <property name="styleSheet">
+       <string>background: #f3f4f6; border: none;</string>
+      </property>
+      <widget class="QWidget" name="scrollAreaWidgetContents">
+       <property name="geometry">
+        <rect>
+         <x>0</x>
+         <y>0</y>
+         <width>880</width>
+         <height>680</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string>background: #f3f4f6;</string>
+       </property>
+       <layout class="QVBoxLayout" name="mainLayout">
+        <property name="spacing">
+         <number>16</number>
+        </property>
+        <property name="leftMargin">
+         <number>20</number>
+        </property>
+        <property name="topMargin">
+         <number>20</number>
+        </property>
+        <property name="rightMargin">
+         <number>20</number>
+        </property>
+        <property name="bottomMargin">
+         <number>20</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="titleLabel">
+          <property name="font">
+           <font>
+            <pointsize>28</pointsize>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="styleSheet">
+           <string>color: #111827; padding: 4px 0px;</string>
+          </property>
+          <property name="text">
+           <string>Settings</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QFrame" name="accountSection">
+          <property name="styleSheet">
+           <string>background: white; border-radius: 8px; padding: 16px;</string>
+          </property>
+          <property name="frameShape">
+           <enum>QFrame::Shape::Box</enum>
+          </property>
+          <layout class="QVBoxLayout" name="accountLayout">
+           <property name="spacing">
+            <number>12</number>
+           </property>
+           <item>
+            <widget class="QLabel" name="accountSectionTitle">
+             <property name="font">
+              <font>
+               <pointsize>18</pointsize>
+               <bold>true</bold>
+              </font>
+             </property>
+             <property name="styleSheet">
+              <string>color: #111827;</string>
+             </property>
+             <property name="text">
+              <string>Account Information</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <layout class="QHBoxLayout" name="nameLayout">
+             <item>
+              <widget class="QLabel" name="firstNameLabel">
+               <property name="font">
+                <font>
+                 <pointsize>14</pointsize>
+                </font>
+               </property>
+               <property name="styleSheet">
+                <string>color: #374151;</string>
+               </property>
+               <property name="text">
+                <string>First Name</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="lastNameLabel">
+               <property name="font">
+                <font>
+                 <pointsize>14</pointsize>
+                </font>
+               </property>
+               <property name="styleSheet">
+                <string>color: #374151;</string>
+               </property>
+               <property name="text">
+                <string>Last Name</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <layout class="QHBoxLayout" name="nameInputLayout">
+             <item>
+              <widget class="QLineEdit" name="firstNameInput">
+               <property name="styleSheet">
+                <string>background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 6px; padding: 8px; color: #111827; font-size: 14px;</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLineEdit" name="lastNameInput">
+               <property name="styleSheet">
+                <string>background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 6px; padding: 8px; color: #111827; font-size: 14px;</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <widget class="QLabel" name="usernameLabel">
+             <property name="font">
+              <font>
+               <pointsize>14</pointsize>
+              </font>
+             </property>
+             <property name="styleSheet">
+              <string>color: #374151;</string>
+             </property>
+             <property name="text">
+              <string>Username</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLineEdit" name="usernameDisplay">
+             <property name="styleSheet">
+              <string>background: #f3f4f6; border: 1px solid #e5e7eb; border-radius: 6px; padding: 8px; color: #6b7280; font-size: 14px;</string>
+             </property>
+             <property name="readOnly">
+              <bool>true</bool>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLabel" name="emailLabel">
+             <property name="font">
+              <font>
+               <pointsize>14</pointsize>
+              </font>
+             </property>
+             <property name="styleSheet">
+              <string>color: #374151;</string>
+             </property>
+             <property name="text">
+              <string>Email</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLineEdit" name="emailDisplay">
+             <property name="styleSheet">
+              <string>background: #f3f4f6; border: 1px solid #e5e7eb; border-radius: 6px; padding: 8px; color: #6b7280; font-size: 14px;</string>
+             </property>
+             <property name="readOnly">
+              <bool>true</bool>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QPushButton" name="saveNameButton">
+             <property name="styleSheet">
+              <string>QPushButton { background: #3b82f6; color: white; border: none; border-radius: 6px; font-weight: 500; font-size: 14px; padding: 10px 20px; } QPushButton:hover { background: #2563eb; }</string>
+             </property>
+             <property name="text">
+              <string>Save Name</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <widget class="QFrame" name="notificationSection">
+          <property name="styleSheet">
+           <string>background: white; border-radius: 8px; padding: 16px;</string>
+          </property>
+          <property name="frameShape">
+           <enum>QFrame::Shape::Box</enum>
+          </property>
+          <layout class="QVBoxLayout" name="notificationLayout">
+           <property name="spacing">
+            <number>12</number>
+           </property>
+           <item>
+            <widget class="QLabel" name="notificationSectionTitle">
+             <property name="font">
+              <font>
+               <pointsize>18</pointsize>
+               <bold>true</bold>
+              </font>
+             </property>
+             <property name="styleSheet">
+              <string>color: #111827;</string>
+             </property>
+             <property name="text">
+              <string>Notification Settings</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLabel" name="notificationDescription">
+             <property name="styleSheet">
+              <string>color: #6b7280; font-size: 13px; padding: 0px;</string>
+             </property>
+             <property name="wordWrap">
+              <bool>true</bool>
+             </property>
+             <property name="text">
+              <string>Configure when you receive due date reminders. You'll be notified before tasks are due based on this setting. Additionally, you'll automatically be notified when it's time to start working (based on estimated duration), which triggers at the calculated start time.</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLabel" name="notificationLabel">
+             <property name="font">
+              <font>
+               <pointsize>14</pointsize>
+              </font>
+             </property>
+             <property name="styleSheet">
+              <string>color: #374151; font-weight: 500;</string>
+             </property>
+             <property name="text">
+              <string>Due Date Reminder Time</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <layout class="QHBoxLayout" name="notificationControlsLayout">
+             <item>
+              <widget class="QComboBox" name="notificationComboBox">
+               <property name="styleSheet">
+                <string>QComboBox { background: white; border: 1px solid #e5e7eb; border-radius: 6px; padding: 8px; color: #111827; font-size: 14px; min-height: 20px; } QComboBox:hover { border-color: #3b82f6; }</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="saveNotificationButton">
+               <property name="styleSheet">
+                <string>QPushButton { background: #3b82f6; color: white; border: none; border-radius: 6px; font-weight: 500; font-size: 14px; padding: 10px 20px; } QPushButton:hover { background: #2563eb; }</string>
+               </property>
+               <property name="text">
+                <string>Save Notification Settings</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <widget class="QPushButton" name="testNotificationButton">
+             <property name="styleSheet">
+              <string>QPushButton { background: #10b981; color: white; border: none; border-radius: 6px; font-weight: 500; font-size: 14px; padding: 10px 20px; } QPushButton:hover { background: #059669; }</string>
+             </property>
+             <property name="text">
+              <string>Test Notification</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <widget class="QFrame" name="passwordSection">
+          <property name="styleSheet">
+           <string>background: white; border-radius: 8px; padding: 16px;</string>
+          </property>
+          <property name="frameShape">
+           <enum>QFrame::Shape::Box</enum>
+          </property>
+          <layout class="QVBoxLayout" name="passwordLayout">
+           <property name="spacing">
+            <number>12</number>
+           </property>
+           <item>
+            <widget class="QLabel" name="passwordSectionTitle">
+             <property name="font">
+              <font>
+               <pointsize>18</pointsize>
+               <bold>true</bold>
+              </font>
+             </property>
+             <property name="styleSheet">
+              <string>color: #111827;</string>
+             </property>
+             <property name="text">
+              <string>Password</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QPushButton" name="changePasswordButton">
+             <property name="styleSheet">
+              <string>QPushButton { background: #10b981; color: white; border: none; border-radius: 6px; font-weight: 500; font-size: 14px; padding: 10px 20px; } QPushButton:hover { background: #059669; }</string>
+             </property>
+             <property name="text">
+              <string>Change Password</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="statusLabel">
+          <property name="styleSheet">
+           <string>color: #10b981; font-size: 14px; padding: 4px 0px;</string>
+          </property>
+          <property name="text">
+           <string/>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <spacer name="verticalSpacer">
+          <property name="orientation">
+           <enum>Qt::Orientation::Vertical</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>20</width>
+            <height>40</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+       </layout>
+      </widget>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
+
